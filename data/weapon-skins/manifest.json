@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24T07:15:52.785845+00:00",
-  "total": 13602,
+  "updatedAt": "2026-11-30T03:08:38.907560Z",
+  "total": 13604,
   "games": [
     {
       "id": "valorant",
@@ -11,7 +11,7 @@
       "meleeCount": 177,
       "withVideoCount": 585,
       "withAnimationCount": 0,
-      "updatedAt": "2026-11-23T06:13:44Z",
+      "updatedAt": "2026-11-30T03:00:57Z",
       "coverage": {
         "sourceRecordCount": 1438,
         "cataloguedCount": 1396,
@@ -24,8 +24,8 @@
         "meleeCount": 177,
         "withVideoCount": 585,
         "videoCount": 2746,
-        "reviewedVideoCount": 2,
-        "sampleReviewedVideoCount": 1,
+        "reviewedVideoCount": 1,
+        "sampleReviewedVideoCount": 0,
         "sourceConfirmedVideoCount": 1,
         "previewVideoCount": 2745,
         "dedicatedInspectVideoCount": 1,
@@ -39,7 +39,7 @@
         "name": "Valorant-API",
         "type": "community_catalogue",
         "url": "https://valorant-api.com/",
-        "retrievedAt": "2026-11-23T06:13:44Z"
+        "retrievedAt": "2026-11-30T03:00:57Z"
       }
     },
     {
@@ -50,7 +50,7 @@
       "meleeCount": 14,
       "withVideoCount": 290,
       "withAnimationCount": 0,
-      "updatedAt": "2026-11-24T07:15:52.785845+00:00",
+      "updatedAt": "2026-11-30T03:01:07.838184+00:00",
       "coverage": {
         "status": "partial",
         "catalogScope": "official_account_all_available_history",
@@ -186,18 +186,18 @@
       "id": "cod-mobile",
       "name": "使命召唤手游",
       "url": "data/weapon-skins/cod-mobile.json",
-      "count": 4273,
+      "count": 4274,
       "meleeCount": 626,
       "withVideoCount": 4,
       "withAnimationCount": 203,
-      "updatedAt": "2026-11-24T02:10:57Z",
+      "updatedAt": "2026-11-30T03:03:25Z",
       "coverage": {
         "status": "catalogued",
         "complete": false,
-        "sourceRecordCount": 4472,
-        "cataloguedCount": 4273,
+        "sourceRecordCount": 4473,
+        "cataloguedCount": 4274,
         "weaponCount": 179,
-        "gunCount": 3647,
+        "gunCount": 3648,
         "meleeCount": 626,
         "withVideoCount": 4,
         "videoCount": 4,
@@ -233,18 +233,18 @@
         "name": "Zilliongamer COD Mobile 武器皮肤图鉴 / 官方动作选集",
         "type": "community_catalogue",
         "url": "https://zilliongamer.com/call-of-duty-mobile/c/skins-list/call-of-duty-mobile-skins-list",
-        "retrievedAt": "2026-11-24T02:08:59.841991+00:00"
+        "retrievedAt": "2026-11-30T03:01:45.190351+00:00"
       }
     },
     {
       "id": "cf-mobile",
       "name": "穿越火线手游",
       "url": "data/weapon-skins/cf-mobile.json",
-      "count": 844,
+      "count": 845,
       "meleeCount": 132,
       "withVideoCount": 3,
-      "withAnimationCount": 420,
-      "updatedAt": "2026-11-24T02:13:44.145028Z",
+      "withAnimationCount": 421,
+      "updatedAt": "2026-11-30T03:08:38.907560Z",
       "coverage": {
         "status": "partial",
         "complete": false,
@@ -253,129 +253,129 @@
         "historicalCataloguedCount": 324,
         "baselineCount": 252,
         "newLegacyCount": 76,
-        "newOfficialCount": 516,
+        "newOfficialCount": 517,
         "officialSourceMergeCount": 14,
-        "newMediaCount": 34,
-        "officialArticleCount": 1675,
-        "officialCandidateArticleCount": 1675,
+        "newMediaCount": 7,
+        "officialArticleCount": 1678,
+        "officialCandidateArticleCount": 1678,
         "officialArticleUnavailableCount": 0,
-        "officialUniqueArticleIndexCount": 7789,
-        "officialClaimedArticleTotal": 7789,
+        "officialUniqueArticleIndexCount": 7796,
+        "officialClaimedArticleTotal": 7796,
         "officialIndexComplete": true,
-        "officialWindowClaimedTotal": 7789,
+        "officialWindowClaimedTotal": 7796,
         "officialYearWindows": [
           {
             "window": "2010",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.422479Z"
+            "retrievedAt": "2026-11-30T03:07:16.612678Z"
           },
           {
             "window": "2011",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.448618Z"
+            "retrievedAt": "2026-11-30T03:07:16.603031Z"
           },
           {
             "window": "2012",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.439579Z"
+            "retrievedAt": "2026-11-30T03:07:16.617184Z"
           },
           {
             "window": "2013",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.445618Z"
+            "retrievedAt": "2026-11-30T03:07:16.605031Z"
           },
           {
             "window": "2014",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.450617Z"
+            "retrievedAt": "2026-11-30T03:07:16.597756Z"
           },
           {
             "window": "2015",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.596907Z"
+            "retrievedAt": "2026-11-30T03:07:16.737511Z"
           },
           {
             "window": "2016",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.617473Z"
+            "retrievedAt": "2026-11-30T03:07:16.761177Z"
           },
           {
             "window": "2017",
             "claimedTotal": 0,
             "firstPageCount": 0,
-            "retrievedAt": "2026-11-24T02:08:37.605425Z"
+            "retrievedAt": "2026-11-30T03:07:16.748776Z"
           },
           {
             "window": "2018",
             "claimedTotal": 104,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.683278Z"
+            "retrievedAt": "2026-11-30T03:07:16.872150Z"
           },
           {
             "window": "2019",
             "claimedTotal": 146,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.686278Z"
+            "retrievedAt": "2026-11-30T03:07:16.905102Z"
           },
           {
             "window": "2020",
             "claimedTotal": 262,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.834646Z"
+            "retrievedAt": "2026-11-30T03:07:17.028936Z"
           },
           {
             "window": "2021",
             "claimedTotal": 976,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.834646Z"
+            "retrievedAt": "2026-11-30T03:07:17.006347Z"
           },
           {
             "window": "2022",
             "claimedTotal": 1030,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.845679Z"
+            "retrievedAt": "2026-11-30T03:07:17.006347Z"
           },
           {
             "window": "2023",
             "claimedTotal": 1904,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.907941Z"
+            "retrievedAt": "2026-11-30T03:07:17.120309Z"
           },
           {
             "window": "2024",
             "claimedTotal": 1926,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:37.919457Z"
+            "retrievedAt": "2026-11-30T03:07:17.120309Z"
           },
           {
             "window": "2025",
             "claimedTotal": 1053,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:38.112390Z"
+            "retrievedAt": "2026-11-30T03:07:17.376549Z"
           },
           {
             "window": "2026",
-            "claimedTotal": 388,
+            "claimedTotal": 395,
             "firstPageCount": 50,
-            "retrievedAt": "2026-11-24T02:08:38.104882Z"
+            "retrievedAt": "2026-11-30T03:07:17.227630Z"
           }
         ],
         "officialOldestIndexedDate": "2018-06-11 18:04:20",
-        "officialNewestIndexedDate": "2026-11-23 20:27:09",
+        "officialNewestIndexedDate": "2026-11-27 15:43:04",
         "categoryPageCount": 41,
-        "cataloguedCount": 844,
+        "cataloguedCount": 845,
         "excluded": {
           "legacyPrototypeThrowableOrUnresolved": 138,
           "legacyNameDuplicate": 2
         },
-        "scope": "4399七类武器目录全部实际分页；官网枪械道具栏目用公开stime/etime按年份分窗，逐页校验时间范围、ID与total，完整枚举本轮7789篇栏目文章。该索引不等于全游戏皮肤目录，仅正文单件外观和动作关联通过者收录。",
+        "scope": "4399七类武器目录全部实际分页；官网枪械道具栏目用公开stime/etime按年份分窗，逐页校验时间范围、ID与total，完整枚举本轮7796篇栏目文章。该索引不等于全游戏皮肤目录，仅正文单件外观和动作关联通过者收录。",
         "mediaScope": "保留原官方视频与GIF，新增原稿明确对应武器的GIF；检视需紧邻原文明确说明。来源作者可能为社区创作者，腾讯CDN托管不等于官方作者。GIF不计为视频。",
         "remaining": [
           "该官网栏目之外的历史武器/皮肤及后续新增",
@@ -384,21 +384,21 @@
           "精确首发日期与当前版本效果"
         ],
         "note": "CFM国服目录；不与CF端游或CFHD混用，武器变体与纯皮肤差异保留。",
-        "readyCount": 844,
+        "readyCount": 845,
         "pendingImageCount": 0,
         "pendingChromaImageCount": 0,
-        "gunCount": 712,
+        "gunCount": 713,
         "meleeCount": 132,
         "withVideoCount": 3,
-        "withAnimationCount": 420,
-        "withMediaCount": 420,
+        "withAnimationCount": 421,
+        "withMediaCount": 421,
         "retainedHistoricalCount": 0
       },
       "source": {
         "name": "CFM官网枪械道具栏目与4399全分类图鉴",
         "url": "https://cfm.qq.com/web201801/strategy.shtml?type=1",
         "type": "community_catalogue",
-        "retrievedAt": "2026-11-24T02:13:44.145028Z"
+        "retrievedAt": "2026-11-30T03:08:38.907560Z"
       }
     },
     {
