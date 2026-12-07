@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:08:38.907560Z",
-  "total": 13604,
+  "updatedAt": "2026-12-07T03:08:22Z",
+  "total": 13609,
   "games": [
     {
       "id": "valorant",
       "name": "无畏契约",
       "url": "data/weapon-skins/valorant.json",
-      "count": 1396,
-      "meleeCount": 177,
-      "withVideoCount": 585,
+      "count": 1401,
+      "meleeCount": 178,
+      "withVideoCount": 590,
       "withAnimationCount": 0,
-      "updatedAt": "2026-11-30T03:00:57Z",
+      "updatedAt": "2026-12-07T03:01:22Z",
       "coverage": {
-        "sourceRecordCount": 1438,
-        "cataloguedCount": 1396,
+        "sourceRecordCount": 1443,
+        "cataloguedCount": 1401,
         "excluded": {
           "random_favorite": 21,
           "default": 21
         },
         "weaponCount": 21,
-        "gunCount": 1219,
-        "meleeCount": 177,
-        "withVideoCount": 585,
-        "videoCount": 2746,
+        "gunCount": 1223,
+        "meleeCount": 178,
+        "withVideoCount": 590,
+        "videoCount": 2779,
         "reviewedVideoCount": 1,
         "sampleReviewedVideoCount": 0,
         "sourceConfirmedVideoCount": 1,
-        "previewVideoCount": 2745,
+        "previewVideoCount": 2778,
         "dedicatedInspectVideoCount": 1,
         "imageFallbackCount": 47,
         "scope": "本次社区接口的非默认枪械与近战外观目录；不保证已覆盖所有地区和历史发行。",
@@ -39,7 +39,7 @@
         "name": "Valorant-API",
         "type": "community_catalogue",
         "url": "https://valorant-api.com/",
-        "retrievedAt": "2026-11-30T03:00:57Z"
+        "retrievedAt": "2026-12-07T03:01:22Z"
       }
     },
     {
@@ -50,7 +50,7 @@
       "meleeCount": 14,
       "withVideoCount": 290,
       "withAnimationCount": 0,
-      "updatedAt": "2026-11-30T03:01:07.838184+00:00",
+      "updatedAt": "2026-12-07T03:05:51.830413+00:00",
       "coverage": {
         "status": "partial",
         "catalogScope": "official_account_all_available_history",
@@ -190,7 +190,7 @@
       "meleeCount": 626,
       "withVideoCount": 4,
       "withAnimationCount": 203,
-      "updatedAt": "2026-11-30T03:03:25Z",
+      "updatedAt": "2026-12-07T03:08:22Z",
       "coverage": {
         "status": "catalogued",
         "complete": false,
@@ -223,7 +223,7 @@
         "chinaArticleIndexComplete": true,
         "chinaArticleIndexPages": 99,
         "chinaArticleCount": 990,
-        "chinaBlueprintSectionCount": 425,
+        "chinaBlueprintSectionCount": 419,
         "chinaBlueprintCount": 387,
         "chinaWithInspectCount": 6,
         "chinaWithAnimationCount": 203,
@@ -233,7 +233,7 @@
         "name": "Zilliongamer COD Mobile 武器皮肤图鉴 / 官方动作选集",
         "type": "community_catalogue",
         "url": "https://zilliongamer.com/call-of-duty-mobile/c/skins-list/call-of-duty-mobile-skins-list",
-        "retrievedAt": "2026-11-30T03:01:45.190351+00:00"
+        "retrievedAt": "2026-12-07T03:06:26.229494+00:00"
       }
     },
     {
