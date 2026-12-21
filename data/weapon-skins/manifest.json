@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T03:03:21Z",
+  "updatedAt": "2026-12-21T04:20:23Z",
   "total": 13611,
   "games": [
     {
@@ -11,7 +11,7 @@
       "meleeCount": 178,
       "withVideoCount": 590,
       "withAnimationCount": 0,
-      "updatedAt": "2026-12-14T03:01:02Z",
+      "updatedAt": "2026-12-21T04:16:57Z",
       "coverage": {
         "sourceRecordCount": 1443,
         "cataloguedCount": 1401,
@@ -39,7 +39,7 @@
         "name": "Valorant-API",
         "type": "community_catalogue",
         "url": "https://valorant-api.com/",
-        "retrievedAt": "2026-12-14T03:01:02Z"
+        "retrievedAt": "2026-12-21T04:16:57Z"
       }
     },
     {
@@ -50,7 +50,7 @@
       "meleeCount": 14,
       "withVideoCount": 290,
       "withAnimationCount": 0,
-      "updatedAt": "2026-12-14T03:01:11.017074+00:00",
+      "updatedAt": "2026-12-21T04:17:20.421108+00:00",
       "coverage": {
         "status": "partial",
         "catalogScope": "official_account_all_available_history",
@@ -190,7 +190,7 @@
       "meleeCount": 626,
       "withVideoCount": 4,
       "withAnimationCount": 203,
-      "updatedAt": "2026-12-14T03:03:21Z",
+      "updatedAt": "2026-12-21T04:20:23Z",
       "coverage": {
         "status": "catalogued",
         "complete": false,
@@ -223,7 +223,7 @@
         "chinaArticleIndexComplete": true,
         "chinaArticleIndexPages": 99,
         "chinaArticleCount": 990,
-        "chinaBlueprintSectionCount": 417,
+        "chinaBlueprintSectionCount": 414,
         "chinaBlueprintCount": 388,
         "chinaWithInspectCount": 6,
         "chinaWithAnimationCount": 203,
@@ -233,7 +233,7 @@
         "name": "Zilliongamer COD Mobile 武器皮肤图鉴 / 官方动作选集",
         "type": "community_catalogue",
         "url": "https://zilliongamer.com/call-of-duty-mobile/c/skins-list/call-of-duty-mobile-skins-list",
-        "retrievedAt": "2026-12-14T03:01:47.236333+00:00"
+        "retrievedAt": "2026-12-21T04:18:15.079606+00:00"
       }
     },
     {
